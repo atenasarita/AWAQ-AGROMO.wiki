@@ -1,4 +1,4 @@
-### Welcome to the AWAQ-AGROMO wiki!
+# Welcome to the AWAQ-AGROMO wiki!
 
 
 ## Sobre nosotros
