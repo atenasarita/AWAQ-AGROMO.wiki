@@ -1,1 +1,14 @@
-Welcome to the AWAQ-AGROMO wiki!
+### Welcome to the AWAQ-AGROMO wiki!
+
+***
+
+## Sobre nosotros
+
+
+## Nuestra misión
+
+
+## Metodología
+
+
+## Herramientas
