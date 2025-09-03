@@ -1,16 +1,17 @@
-# Welcome to the AWAQ-AGROMO wiki!
+# **Welcome to the AWAQ-AGROMO wiki!**
 
 
 ***
 
 
-## Sobre nosotros
+## **Sobre nosotros**
 
 
-## Nuestra misión
+## **Nuestra misión**
 
 
-## Metodología
+## **Metodología**
 
 
-## Herramientas
+## **Herramientas**
+* Github: Desarrollo 
