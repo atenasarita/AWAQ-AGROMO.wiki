@@ -11,3 +11,18 @@ git clone https://github.com/atenasarita/AWAQ-AGROMO.git
 
 # Entrar al proyecto
 cd AWAQ-AGROMO
+```
+
+## Flujo de trabajo con Git
+
+main → rama estable.
+
+develop → rama de desarrollo.
+
+feature/nombre-feature → ramas para nuevas funcionalidades.
+
+## Estilo de código
+
+Seguir convenciones oficiales de Kotlin.
+
+Commits cortos, en español o inglés, pero consistentes.
